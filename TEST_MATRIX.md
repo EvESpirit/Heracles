@@ -9,7 +9,7 @@
 | McCree | Fan the Hammer (Right Click) | Pass |
 | McCree | Combat Roll | Pass |
 | McCree | Flashbang | Pass |
-| McCree | Ultimate | Fail (does not target any enemies to start charge the shot, thus I'm unable to hit anyone with it) Pass|
+| McCree | Ultimate | Fail (does not target any enemies to start charge the shot, thus I'm unable to hit anyone with it) Passs|
 | Pharah | Primary Fire (Left Click) | Pass |
 | Pharah | Hover Jets (Right Click) | Pass |
 | Pharah | Jump Jet | Pass |
